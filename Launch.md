@@ -1,3 +1,6 @@
+
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
 Work folder
 
 cd ros2_ws/src/mobile_base_unit/src
