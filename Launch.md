@@ -7,7 +7,7 @@ v4l2-ctl --list-devices
 
 
 
-Work folder
+### Source folder on orange and raspberry
 
 cd ros2_ws/src/mobile_base_unit/src
 
