@@ -31,7 +31,11 @@ ros2 launch cloudrobo_ros2 cloudrobo.launch.py
 
 ### For automative
 
+On raspberry
+
 ros2 run voice_recognition command_publisher
+
+on orange
 
 ros2 run tours basic_moving_interactive
 
