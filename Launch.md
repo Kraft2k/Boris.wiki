@@ -43,7 +43,15 @@ ros2 run voice_recognition command_publisher
 
 ros2 run tours basic_moving_interactive
 
+## For tour on manual conrtol
 
+### On orange 
+
+ros2 run tours tour_one_server
+
+### On raspberry
+
+ros2 run tours manual_markers_client
 
 
 
