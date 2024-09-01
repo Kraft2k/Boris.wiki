@@ -15,7 +15,11 @@ ros2 launch rplidar_ros rplidar_a2m8_launch.py
 
 ros2 run mobile_base_unit mobile_base
 
+On orange 
+
 ros2 launch barra_description joystick.launch.py
+
+On raspberry
 
 ros2 run mobile_base_unit go
 
