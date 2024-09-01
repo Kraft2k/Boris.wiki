@@ -15,7 +15,7 @@ ros2 launch rplidar_ros rplidar_a2m8_launch.py
 
 ros2 run mobile_base_unit mobile_base
 
-On orange 
+### On orange 
 
 ros2 launch barra_description joystick.launch.py
 
@@ -33,13 +33,13 @@ ros2 run mobile_base_unit find_markers_client
 
 ros2 launch cloudrobo_ros2 cloudrobo.launch.py
 
-### For automative
+## For automative
 
-On raspberry
+### On raspberry
 
 ros2 run voice_recognition command_publisher
 
-on orange
+### On orange
 
 ros2 run tours basic_moving_interactive
 
