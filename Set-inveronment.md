@@ -1,7 +1,7 @@
-python -m venv <env-name>
+python -m venv rover
 
 Activate
-source <env-name>/bin/activate
+source rover/bin/activate
 
 pip list
 
