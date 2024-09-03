@@ -4,7 +4,7 @@ $ python -m venv rover
 
 $ source rover/bin/activate
 
-pip list
+$ pip list
 
 
 ### Diactivate
