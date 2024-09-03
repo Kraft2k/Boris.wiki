@@ -1,11 +1,15 @@
-python -m venv rover
+$ python -m venv rover
 
-Activate
-source rover/bin/activate
+### Activate
+
+$ source rover/bin/activate
 
 pip list
 
 
-Diactivate
+### Diactivate
+
+$ diactivate
+
 
 
