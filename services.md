@@ -27,3 +27,32 @@ WorkingDirectory=/home/orange-pi
 [Install]
 
 WantedBy=multi-user.target
+
+
+[Unit]
+
+Description= Activate virtual environment with name rover
+
+After=network.target
+
+[Service]
+
+Type=simple
+
+Environment="SHELL=/bin/bash"
+
+Environment="HOME=/home/kraftrobotics"
+
+ExecStart=/usr/bin/bash -c 'source /home/kraftrobotics/rover/bin/activate'
+
+Restart=on-failure
+
+User=kraftrobotics
+
+WorkingDirectory=/home/kraftrobotics
+
+[Install]
+
+WantedBy=multi-user.target
+
+
