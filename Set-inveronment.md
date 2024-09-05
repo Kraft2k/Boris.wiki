@@ -12,4 +12,18 @@ $ pip list
 $ diactivate
 
 
+For ubuntu 24.04 
+
+sudo apt install python3.12-venv
+
+python3 -m venv rover
+
+source rover/bin/activate
+
+
+
+
+
+
+
 
