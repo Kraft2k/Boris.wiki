@@ -54,6 +54,7 @@ ros2 run tours tour_one_server
 ros2 run tours manual_markers_client
 
 
+ros2 run usb_cam usb_cam_node_exe --ros-args --params-file /opt/ros/humble/share/usb_cam/config/params_2.yaml
 
 
 
