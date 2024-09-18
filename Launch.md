@@ -57,6 +57,21 @@ ros2 run tours manual_markers_client
 ros2 run usb_cam usb_cam_node_exe --ros-args --params-file /opt/ros/humble/share/usb_cam/config/params_2.yaml
 
 
+network:
+  version: 2
+  renderer: NetworkManager
+  wifis:
+    wlan0:
+      dhcp4: yes
+      optional: true
+      access-points:
+        "bib5":
+          password: "wifibib5"
+        "HUAWEI_E5586_75D1":
+          password: "uxa6adhk"
+
+
+
 
 
 
