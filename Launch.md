@@ -31,7 +31,9 @@ ros2 run mobile_base_unit find_markers_client
 
 ros2 launch cloudrobo_ros2 cloudrobo.launch.py
 
-For manual
+## For manual
+
+ros2 launch barra_description joystick.launch.py
 
 ## For automative
 
