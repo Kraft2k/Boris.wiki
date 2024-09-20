@@ -22,7 +22,7 @@ ros2 launch barra_description joystick.launch.py
 
 ros2 run mobile_base_unit go
 
-ros2 run mobile_base_unit wandering
+ros2 run mobile_base_unit wandering_with_stops
 
 
 ros2 run tours tour_one_server
