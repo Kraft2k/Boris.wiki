@@ -69,9 +69,9 @@ ros2 run tours detect_marker_client
 
 ros2 run usb_cam usb_cam_node_exe --ros-args --params-file /opt/ros/humble/share/usb_cam/config/params_2.yaml
 
-#Настройка режимов управления в программе TechnoCraft
+# Настройка режимов управления в программе TechnoCraft
 
-##Для включения режима Ручное управления:
+## Для включения режима Ручное управления:
 
 Пользователь должен подключить джойстик по bluetooth
 
@@ -79,25 +79,25 @@ ssh orange-pi@10.0.0.3
 
 Sudo systemctl start manual_control.service
 
-##Для выключения  Ручного управления:
+## Для выключения  Ручного управления:
 
 ssh orange-pi@10.0.0.3
 
 Sudo systemctl stop manual_control.service
 
-##Для включения  Aвтоматичекого управления:
+## Для включения  Aвтоматичекого управления:
 
 ssh ubuntu@10.0.0.4
 
 Sudo systemctl start auto_control.service
 
-##Для выключения  Aвтоматичекого управления:
+## Для выключения  Aвтоматичекого управления:
 
 ssh ubuntu@10.0.0.4
 
 Sudo systemctl stop auto_control.service
 
-##Для включения  режима Экскурсия:
+## Для включения  режима Экскурсия:
 
 Пользователь должен подключить джойстик по bluetooth
 
@@ -113,7 +113,7 @@ Sudo systemctl start tour_server.service
 
 Sudo systemctl start manual_control.service
 
-##Для выключения  режима Экскурсия:
+## Для выключения  режима Экскурсия:
 
 shh [ubuntu@10.0.0.4](http://ubuntu@10.0.0.4/)
 
